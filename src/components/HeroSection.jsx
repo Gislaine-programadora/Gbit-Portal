@@ -1,5 +1,5 @@
 const HeroSection = () => (
-  <section className="bg-gradient-to-r from-orange-500 to-red-500 text-white py-20 px-6 text-center">
+  <section className="bg-gradient-to-r from-orange-500 to-red-500 text-white py-20 px-6 text-center shadow-inner">
     <h1 className="text-5xl font-bold mb-6">🔥 Gbit Framework</h1>
     <p className="text-xl mb-4">Crie seu projeto completo com apenas um comando</p>
     <div className="bg-black bg-opacity-30 text-green-300 font-mono p-4 rounded-md inline-block mb-6">
