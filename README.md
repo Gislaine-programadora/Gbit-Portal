@@ -2,7 +2,9 @@
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 
-Adicione aqui uma breve descrição do que este projeto faz.
+
+ Gbit Framework
+Crie aplicações completas — Backend, Frontend e Smart Contracts — com apenas um comando.
 
 ## 🚀 Instalação
 
