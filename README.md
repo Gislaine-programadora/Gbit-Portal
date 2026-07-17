@@ -9,13 +9,13 @@ Crie aplicações completas — Backend, Frontend e Smart Contracts — com apen
 ## 🚀 Instalação
 
 ```bash
-npm install
+npm install create-gbit-app  
 ```
 
 ## ▶️ Como rodar
 
 ```bash
-npm run dev
+npx create-gbit-app my-project
 ```
 
 ## 📜 Scripts disponíveis
